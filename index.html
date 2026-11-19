@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calvin's Institutes Study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f6f2; --surface:#ffffff; --ink:#1d1f24; --muted:#5d6068; --rule:#dcd9d0; --rubric:#9e1b22;
+  --display:"IM Fell English", Georgia, serif; --body:"Source Serif 4", Georgia, serif;
+  --ui:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#16171a; --surface:#1e2024; --ink:#e7e5df; --muted:#a3a39d; --rule:#34363b; --rubric:#e0787b; color-scheme: dark; }
+}
+*{ box-sizing:border-box; }
+body{ margin:0; background:var(--paper); color:var(--ink); font-family:var(--body); line-height:1.6; }
+main{ max-width:44rem; margin:0 auto; padding:3rem 16px 4rem; }
+h1{ font-family:var(--display); font-weight:400; font-size:clamp(2rem,6vw,2.8rem); line-height:1.15; margin:0 0 .5rem; }
+.lede{ color:var(--muted); margin:0 0 2.5rem; }
+.eyebrow{ font-family:var(--ui); font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:var(--rubric); margin:0 0 .5rem; }
+ol{ list-style:none; padding:0; margin:0; display:grid; gap:1rem; }
+a.card{ display:block; background:var(--surface); border:1px solid var(--rule); border-radius:10px; padding:1.25rem 1.4rem; color:inherit; text-decoration:none; transition:border-color .15s; }
+a.card:hover, a.card:focus-visible{ border-color:var(--rubric); }
+.card .ref{ font-family:var(--ui); font-size:.8rem; color:var(--rubric); font-weight:600; }
+.card h2{ font-family:var(--display); font-weight:400; font-size:1.4rem; margin:.2rem 0 .3rem; }
+.card p{ margin:0; color:var(--muted); font-size:.95rem; }
+footer{ margin-top:3rem; font-family:var(--ui); font-size:.8rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Bible Study</p>
+  <h1>Calvin's Institutes of the Christian Religion</h1>
+  <p class="lede">Reading guides for our study group. Pick a session below.</p>
+  <ol>
+    <!-- Add a new <li> for each study session, newest at the bottom -->
+    <li><a class="card" href="studies/book1-ch14-15.html">
+      <span class="ref">Book I, Chapters 14 to 15</span>
+      <h2>Of Angels, Devils, and the Making of Man</h2>
+      <p>Creation, the nature of angels and devils, and the state of man as created.</p>
+    </a></li>
+  </ol>
+  <footer>Text: Thomas Norton translation (1561), public domain.</footer>
+</main>
+</body>
+</html>
